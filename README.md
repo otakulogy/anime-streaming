@@ -9,7 +9,7 @@
 A curated list of worldwide legal anime streaming.
 This list specifically made for Japanese animation works.
 
-For searching specific anime, you can use [LiveChart](https://www.livechart.me) (more reliable global coverage), [MyAnimeList](https://myanimelist.net/), [AniList](anilist.co/), [because.moe](http://because.moe/) (US, UK, CA, AU only), [Kitsu](https://kitsu.io/anime) (US only), or [JustWatch](https://www.justwatch.com).
+For searching specific anime, you can use [LiveChart](https://www.livechart.me) (more reliable global coverage), [MyAnimeList](https://myanimelist.net/), [AniList](anilist.co/), [because.moe](http://because.moe/) (US, UK, CA, AU only), [Kitsu](https://kitsu.io/anime) (US only), [AniLegit](https://anilegit.com) (Thailand only), or [JustWatch](https://www.justwatch.com).
 
 ## Contents:
 - [Anime Streaming Platform](#anime-streaming-platform)
